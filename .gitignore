@@ -1,0 +1,14 @@
+# 后端serve忽略
+serve/node_modules
+serve/logs
+serve/.env
+serve/temp
+serve/*.log
+serve/bin
+
+# 全局编辑器、系统文件
+.vscode
+.idea
+.DS_Store
+*.swp
+*.swo
